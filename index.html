@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formulario Ipec</title>
+
+        <!-- llamado a la hoja de estilo-->>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Instituto Profesional de Educacion Comunitaria</h1>
+            <p>Formulario de prematrícula</p>
+            <img src="logo_IPEC.png">
+        </header>
+
+        <div class="contenedor">
+            <h2>Registro de Solicitud</h2>
+
+            <form id="formulario">
+
+                <fieldset>
+                    <legend>1. Datos del estudiante</legend>
+
+                        <div class ="fila">
+                            <div class="grupo">
+                                <label for="nombre">Nombre Completo</label>
+                                <input type="text" id="nombre" placeholder="Digite el nombre completo">
+                            </div>
+
+                        <div class="fila">
+                                <div class="grupo">
+                                    <label for="edad">Edad:</label>
+                                    <input type="number" id="edad" min="5" max="80" placeholder="Digite la edad">
+                            </div>
+
+                        <div class="grupo">
+                                <label for="nivel">Nacionalidad</label>
+                                <select id="nivel">
+                                    <option value="">Seleccione una opcion</option>
+                                    <option value="Costarricense">Costarricense</option>
+                                    <option value="Nicaraguense">Nicaraguense</option>
+                                    <option value="Panameño">Panameño</option>
+                                    <option value="Colombiano">Colombiano</option>
+                                    <option value="Argentino">Argentino</option>
+                                </select>
+                            </div>
+                        </div>
+                    
+
+                            <div class="grupo">
+                                <label for="nivel">Genero</label>
+                                <select id="nivel">
+                                    <option value="">Seleccione una opcion</option>
+                                    <option value="Masculino">Masculino</option>
+                                    <option value="Femenino">Femenino</option>
+                                    <option value="No binario">No binario</option>
+                                </select>
+                            </div>
+
+                    
+                        </div>
+                        <div class="fila">
+                        <div class="contenedor-fecha">
+                        <label for="fechaNacimiento">Fecha de Nacimiento:</label>
+                        <input type="date" id="fechaNacimiento" name="fechaNacimiento">
+                        </div>
+
+                        <div class="grupo">
+                            <label for="direccion">Dirección exacta:</label>
+                            <textarea id="detalle" placeholder="Escriba su dirección exacta"></textarea>
+                         </div>
+
+                            <div class ="grupo">
+                                <label for ="teléfono">Teléfono</label>
+                                <input type="text" id="seccion" placeholder="Escriba su número de teléfono">
+                            </div>    
+
+                             <div class ="grupo">
+                                <label for ="Correo">Correo</label>
+                                <input type="text" id="seccion" placeholder="Escriba su dirección de correo">
+                            </div>    
+
+
+                        </div>
+    
+                </fieldset>
+
+            
+
+                <fieldset>
+                    <legend>2. Datos del Encargado</legend>
+
+                    <div class="fila">
+                        <div class="grupo">
+                            <label for="encargado">Nombre del Encargado</label>
+                            <Input type="text" id="encargado" placeholder="Nombre Completo">
+                        </div>
+
+                        <div class="grupo">
+                                    <label for="edad">Edad:</label>
+                                    <input type="number" id="edad" min="5" max="80" placeholder="Digite la edad">
+                            </div>
+
+                            <div class="grupo">
+                                <label for="nivel">Nacionalidad</label>
+                                <select id="nivel">
+                                    <option value="">Seleccione una opcion</option>
+                                    <option value="Costarricense">Costarricense</option>
+                                    <option value="Nicaraguense">Nicaraguense</option>
+                                    <option value="Panameño">Panameño</option>
+                                    <option value="Colombiano">Colombiano</option>
+                                    <option value="Argentino">Argentino</option>
+                                </select>
+                            </div>
+
+                    </div>
+
+                        <div class="fila">
+                            <div class="grupo">
+                                <label for="telefono">Teléfono:</label>
+                                <input type="tel" id="telefono" placeholder="Ejemplo: 8888-8888">
+                            </div>
+                        
+                         <div class="grupo">
+                                <label for="nivel">Grado Escolaridad</label>
+                                <select id="nivel">
+                                    <option value="">Seleccione una opcion</option>
+                                    <option value="incompleto">Colegio incompleto</option>
+                                    <option value="educacionmedia">Bachillerato en Educación Media</option>
+                                    <option value="tecnico">Técnico en Educación media</option>
+                                     <option value="Bachillerato">Bachillerato en Universidad</option>
+                                    <option value="licenciatura">Licenciatura</option>
+                                    
+                                </select>
+                            </div>
+
+                            <div class="grupo">
+                                <label for="correo">Correo Electronico</label>
+                                <input type="email" id="correo" placeholder="ejemplo@.correo.com">
+                            </div>
+
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>3. Datos Formación Academica</legend>
+
+                        <div class="grupo">
+                                <label for="nombre">Centro Educativo de Procedencia</label>
+                                <input type="text" id="nombre" placeholder="Digite el Centro Educativo">
+                            </div>
+
+                        <label>¿Has repetido algún grado?</label><br>
+                            <input type="radio" id="si" name="enfermedad" value="si">
+	<label for="si">SI</label>
+    <input type="radio" id="no" name="enfermedad" value="si">
+	<label for="no">NO</label><br>
+
+                    </fieldset>
+
+                <fieldset>
+                <legend>4. Modalidad a matricular</legend>
+
+
+
+                        <div class="grupo">
+                            <label for="tipoSolicitud"> Plan de Estudio:</label>
+                            <select id="TipoSolicitud">
+                                <option value="">Seleccione una opción:</option>
+                                <option value="primernivel">I nivel (Primaria)</option>
+                                <option value="segundonivel">II nivel (séptimo, octavo y noveno)</option>
+                                <option value="tercernivel">III nivel (decimo, undécimo)</option>
+                             
+                            </select>
+                        </div>
+
+                        <div id="campoAusencia" class="oculto">
+                            <div class="fila">
+                                <div class="grupo">
+                                    <label for="fechaAusencia">Fecha de ausencia:</label>
+                                    <input type="date" id="fechaAusencia">
+                                </div>
+
+                                 <div class="grupo">
+                                    <label for="motivoAusencia">Motivo de Ausencia</label>
+                                    <input type="text" id="motivoAusencia" placeholder="Ejemplo: cita medica">
+                                </div>
+                             </div>
+                        </div>
+
+                        <div id="campoReunion" class="oculto">
+                            <div class="fila">
+                                <div class="grupo">
+                                    <label for="fechaReunion">Fecha sugerida:</label>
+                                    <input type="date" id="fechaReunion">
+                                </div>
+
+                                <div class="grupo">
+                                    <label for="horaReunion">Hora sugerida</label>
+                                    <input type="time" id="horaReunion">
+                            </div>
+                         </div>
+                    </div>
+
+                    
+                        
+                        <div class="grupo">
+                            <label for="especialidad">Especialidad Técnica</label>
+                            <select id="especialidad">
+                                <option value="">Selecciona una opción</option>
+                                <option value="desarrollo">Desarrollo Web.</option>
+                                <option value="salud">Salud Ocupacional</option>
+                                <option value="secretariado">Secretariado Ejecutivo</option>
+                                <option value="administracion">Administración, Logística y distribución</option>
+                                <option value="contabilidad">Contabilidad y finanzas</option>
+                                <option value="Alta">Ejecutivo Comercial y servicio al cliente</option>
+                        
+                            </select>
+                        </div>
+
+                        <div class="grupo">
+                            <label for="libres">Cursos Libres</label>
+                            <select id="libres">
+                                <option value="">Selecciona una opción</option>
+                                <option value="">Taller de música</option>
+                                <option value="desarrollo">Corte y confección</option>
+                                <option value="salud">Computación</option>
+                                <option value="secretariado">Preparación de Bebidad</option>
+                                <option value="administracion">Montajes eléctricos</option>
+                                <option value="contabilidad">Elaboración de confites</option>
+                                <option value="Alta">Taller de pintura</option>
+                                <option value="administracion">Alta Costura</option>
+                                <option value="contabilidad">Inglés conversacional</option>
+                                <option value="Alta">Confección de accesorios.</option>
+
+                            </select>
+                        </div>
+
+                        <div class="grupo">
+                            <label for="urgencia">Nivel de urgencia</label>
+                            <select id="especialidad">
+                                <option value="">Selecciona una opción</option>
+                                <option value="bajo">Bajo</option>
+                                <option value="medio">Medio</option>
+                                <option value="alto">Alto</option>
+                            
+                            </select>
+                        </div>
+
+                         <div class="grupo">
+                            <label for="archivo">Adjuntar documentos adicionales:</label>
+                            <input type="file" id="archivo">   
+                         </div>
+
+                         <div class="grupo">
+                            <label for="direccion">Detalles de la solicitud (Opcion):</label>
+                            <textarea id="detalles" placeholder="Añada detalles adicionales"></textarea>
+                         </div>
+
+                         <div class="grupo">
+                            <label>
+                                <input type="checkbox" id="autorización" class="check">
+                            Autorizo el uso de esta información para fines educativos y administrativos.
+                            </label>
+                        </div>
+                    
+        <div class="grupo">
+            <label>
+                <input type="checkbox" id="veracidad" class="check">
+                Declaro que la informacion brindada es verdadera.
+            </label>
+        </div>
+    </fieldset>
+ 
+        <div class="botones">
+          <button type="submit" class="btn-enviar">Enviar formulario</button>
+         <button type="reset" class="btn-limpiar">Limpiar formulario</button>
+     </div>
+
+     <div id="mensajeRespuesta" class="mensaje"></div>
+
+</form>
+
+    <div id="resumen" class="resumen">
+        <h3>Resumen de la solicitud enviada</h3>
+        <p id="datosResumen"></p>
+    </div>
+</div>
+   
+    <footer>
+         Instituto Profesional de Educación Comunitaria © 2026
+    </footer>
+
+    <!--Llamado al archivo Javascript-->
+    <script scr="index.js"></script>
+    
+</body>
+</html>
